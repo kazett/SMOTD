@@ -1,0 +1,29 @@
+# Author: Kazet
+# ===== SimpleMOTD =====
+# Warna pakai kode & (contoh &6 = emas, &l = bold)
+# Placeholder yang bisa dipakai di MOTD & hover:
+#   [ONLINEPLAYER]  = jumlah pemain online
+#   [MAXPLAYER]     = max pemain
+#   [DISCORD]       = isi dari 'discord' di bawah
+#   [VERSION]       = isi dari 'version' di bawah
+
+discord: "discord.gg/GANTI-LINK"
+version: "ALL"
+
+# Tulisan di bawah nama server (2 baris)
+motd:
+  - "&6&lEVERLANDSMP &c&lEVENT SERVER"
+  - "&aJAVA-BEDROCK &c#JANGANCHEAT &7[&f[ONLINEPLAYER]&7/&f[MAXPLAYER]&7]"
+
+# Muncul pas kursor diarahkan ke ping / jumlah pemain
+hover:
+  enabled: true
+  lines:
+    - "&r"
+    - "      &6&lEVERLANDSMP"
+    - "&r"
+    - "&9DISCORD &7> &f[DISCORD]"
+    - "&aVERSION &7> &f[VERSION]"
+    - "&r"
+    - "      &d&lENJOY THE EVENT"
+    - "&r"

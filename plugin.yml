@@ -1,0 +1,14 @@
+name: SimpleMOTD
+version: '${project.version}'
+main: com.simplemotd.SimpleMOTD
+api-version: '1.21'
+description: MOTD simpel dengan hover text, semua bisa diubah di config
+authors: [Kazet]
+commands:
+  simplemotd:
+    description: Reload config SimpleMOTD
+    usage: /simplemotd reload
+    aliases: [smotd]
+permissions:
+  simplemotd.reload:
+    default: op
